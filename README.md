@@ -13,6 +13,7 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 | [ZBrush-Collision-Check](https://github.com/regdiliKUN/ZBrush-Collision-Check) | Check every pair of SubTools for intersections in one click · 一键检查子工具两两穿插，分件打印前自检 |
 | [zbrush-local-quad-retopo](https://github.com/regdiliKUN/zbrush-local-quad-retopo) | Retopologize only the masked area into quads, welded to the rest · 只把遮罩区域重拓扑成四边面，边界无缝 |
 | [ZBrush-MaskTransfer](https://github.com/regdiliKUN/ZBrush-MaskTransfer) | Transfer a mask to another SubTool, even with different topology · 把遮罩转到另一个拓扑不同的子工具上 |
+| [ZBrush-BatchMirror](https://github.com/regdiliKUN/ZBrush-BatchMirror) | Mirror every SubTool of a Tool across X/Y/Z=0 in one go, right in SubTool Master · 整套分件一键镜像，按钮就在子工具大师里 |
 | [ZBrush-FragClean](https://github.com/regdiliKUN/ZBrush-FragClean) | Find and delete loose fragments before booleans · 布尔前清理与主体分离的小碎面 |
 | [zbrush-eyetrace](https://github.com/regdiliKUN/zbrush-eyetrace) | Trace figurine eye decals over a faded sketch · 像 PS 一样垫旧稿描眼睛水贴 |
 | [zbrush-plugin-manager](https://github.com/regdiliKUN/zbrush-plugin-manager) | Enable / disable / install plugins for any ZBrush version · 一键启用、禁用、安装、删除插件 |
