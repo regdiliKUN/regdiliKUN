@@ -23,7 +23,14 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 | [zbrush-eyetrace](https://github.com/regdiliKUN/zbrush-eyetrace) | Trace figurine eye decals over a faded sketch · 像 PS 一样垫旧稿描眼睛水贴 |
 | [zbrush-plugin-manager](https://github.com/regdiliKUN/zbrush-plugin-manager) | Enable / disable / install plugins for any ZBrush version · 一键启用、禁用、安装、删除插件 |
 | [ZBridge](https://github.com/regdiliKUN/ZBridge) | Convert ZTL files between ZBrush versions (2025 ↔ 2022) · ZTL 跨版本转换 |
+
+#### 📚 Learning guides · 学习指南
+
+| Project | What it does · 做什么 |
+|---|---|
 | [zbrush-learning-guide](https://github.com/regdiliKUN/zbrush-learning-guide) | Hover any button and press a hotkey for a detailed Chinese explanation · 悬停按钮按快捷键，弹出中文功能说明 |
+| [blender-learning-guide](https://github.com/regdiliKUN/blender-learning-guide) | Blender add-on: 72 Chinese tutorials, search by category, right-click help on native controls · Blender 中文学习指南：72 项教程、分类搜索、原生控件右键说明 |
+| [maya-learning-guide](https://github.com/regdiliKUN/maya-learning-guide) | Maya plugin: hover help for features, search and a personal knowledge base (Maya 2023/2025) · Maya 中文学习指南：悬浮功能说明、搜索与个人知识库 |
 
 #### 🖨️ 3D printing & figurines · 3D 打印与手办
 
