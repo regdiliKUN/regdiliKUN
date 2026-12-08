@@ -54,6 +54,7 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 | [shengtu-studio](https://github.com/regdiliKUN/shengtu-studio) | Local image generation: text, reference images, 3D models, sketches and markups as input; swappable model core · 本地生图，可换内核 |
 | [aesthetic-judge](https://github.com/regdiliKUN/aesthetic-judge) | Honest local critique of images that learns your taste · 不拍马屁的本地图片审美评审 |
 | [BiliSummary](https://github.com/regdiliKUN/BiliSummary) | Timestamped summaries of Bilibili videos · B 站视频带时间戳的结构化摘要 |
+| [VoiceShift](https://github.com/regdiliKUN/VoiceShift) | Real-time AI voice changer for Windows: RVC voices + WORLD vocoder, local or cloud compute · 实时 AI 变声器，本地/云端混合算力 |
 | [VoxScribe-Offline-ASR](https://github.com/regdiliKUN/VoxScribe-Offline-ASR) | Offline speech-to-text, single EXE · 离线语音转文字，单文件免安装 |
 | [info-butler](https://github.com/regdiliKUN/info-butler) | Local-first notes that organize, link and summarize themselves · 自动分类、关联、总结的个人知识库 |
 | [note-review-system](https://github.com/regdiliKUN/note-review-system) | Sentence-level AI proofreading for Chinese notes · 本地大模型逐句审校中文笔记 |
@@ -70,6 +71,10 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 - [codex-session-counter](https://github.com/regdiliKUN/codex-session-counter): session counter bar and tray popup for Codex (preview) · Codex 会话计数浮窗（预览版）
 - [creative-tools-atlas](https://github.com/regdiliKUN/creative-tools-atlas): atlas of creative tools on GitHub · GitHub 创作工具星图
 - [ruic-studio](https://github.com/regdiliKUN/ruic-studio): browser-based Live2D-style avatar studio · 浏览器端虚拟形象工作室
+- [DaigouBridge](https://github.com/regdiliKUN/DaigouBridge): explains young people's slang to elders with everyday examples, offline word bank · 代沟桥：用生活例子给长辈解释网络新词
+- [workbuddy-voice-input](https://github.com/regdiliKUN/workbuddy-voice-input): click-to-record voice input with live transcription and engine fallback · 语音输入组件：单击录音、实时转译
+- [screen-off](https://github.com/regdiliKUN/screen-off): turn off the monitor in one double-click · 一键息屏
+- [RuiC-PoseAtlas-Desktop](https://github.com/regdiliKUN/RuiC-PoseAtlas-Desktop): new icon and launcher for the Windows build of [RuiC-PoseAtlas](https://github.com/HRuiCcc/RuiC-PoseAtlas) · 姿势图鉴桌面版图标更新
 - [web-image-grabber](https://github.com/regdiliKUN/web-image-grabber) · [desktop-icon-manager](https://github.com/regdiliKUN/desktop-icon-manager): small Windows utilities · Windows 小工具
 
 </details>
