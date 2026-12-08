@@ -10,6 +10,11 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 
 | Project | What it does · 做什么 |
 |---|---|
+| [ZBrush-GrooveFix](https://github.com/regdiliKUN/ZBrush-GrooveFix) | Re-cut narrow grooves that DynaMesh filled, fused or bridged; only the masked area changes · DynaMesh 后粘连、填浅的窄沟一键刻开 |
+| [ZHairGen](https://github.com/regdiliKUN/ZHairGen) | Grow editable, printable hair strands from a mask · 从遮罩长出可编辑、可打印的发束 |
+| [HairFlow](https://github.com/regdiliKUN/HairFlow) | Seam-free long hair grooves with one Curve-mode stroke · 长发沟壑一笔贯通 |
+| [ZBrush-StageKeep](https://github.com/regdiliKUN/ZBrush-StageKeep) | Keep Stager Home/Target stages through Mirror And Weld, DynaMesh, ZRemesher · 镜像焊接后起始/终止阶段不丢失 |
+| [ZBrush-KH-Stage](https://github.com/regdiliKUN/ZBrush-KH-Stage) | Switch a whole group between Home/Target stages and keep sculpting · 固定拓扑两阶段整组切换与继续雕刻 |
 | [ZBrush-Collision-Check](https://github.com/regdiliKUN/ZBrush-Collision-Check) | Check every pair of SubTools for intersections in one click · 一键检查子工具两两穿插，分件打印前自检 |
 | [zbrush-local-quad-retopo](https://github.com/regdiliKUN/zbrush-local-quad-retopo) | Retopologize only the masked area into quads, welded to the rest · 只把遮罩区域重拓扑成四边面，边界无缝 |
 | [ZBrush-MaskTransfer](https://github.com/regdiliKUN/ZBrush-MaskTransfer) | Transfer a mask to another SubTool, even with different topology · 把遮罩转到另一个拓扑不同的子工具上 |
@@ -18,12 +23,16 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 | [zbrush-eyetrace](https://github.com/regdiliKUN/zbrush-eyetrace) | Trace figurine eye decals over a faded sketch · 像 PS 一样垫旧稿描眼睛水贴 |
 | [zbrush-plugin-manager](https://github.com/regdiliKUN/zbrush-plugin-manager) | Enable / disable / install plugins for any ZBrush version · 一键启用、禁用、安装、删除插件 |
 | [ZBridge](https://github.com/regdiliKUN/ZBridge) | Convert ZTL files between ZBrush versions (2025 ↔ 2022) · ZTL 跨版本转换 |
+| [zbrush-learning-guide](https://github.com/regdiliKUN/zbrush-learning-guide) | Hover any button and press a hotkey for a detailed Chinese explanation · 悬停按钮按快捷键，弹出中文功能说明 |
 
 #### 🖨️ 3D printing & figurines · 3D 打印与手办
 
 | Project | What it does · 做什么 |
 |---|---|
-| [ModelPaintPal](https://github.com/regdiliKUN/ModelPaintPal) | Find, mix and match hobby paints · 模型漆找色、调色助手（[Android](https://github.com/regdiliKUN/ModelPaintPal-APK)） |
+| [PegCheck](https://github.com/regdiliKUN/PegCheck) | Check split print parts before assembly: peg clearance, interference, undercuts, wall thickness · 手办分件桩位公差、干涉、倒扣、壁厚检测 |
+| [eye-decal-designer](https://github.com/regdiliKUN/eye-decal-designer) | Draw figurine eye waterslide decals with an Illustrator-style pen, export at real size · 钢笔描参考图画手办眼睛水贴 |
+| [zbrush-rizomuv-eye-uv-bridge](https://github.com/regdiliKUN/zbrush-rizomuv-eye-uv-bridge) | Eye decal OBJ from ZBrush → RizomUV auto-unwrap into 0–1 with a stretch check · 眼贴 UV 自动展开到 RizomUV |
+| [ModelPaintPal](https://github.com/regdiliKUN/ModelPaintPal) | Find, mix and match hobby paints · 模型漆找色、调色助手（[Android](https://github.com/regdiliKUN/ModelPaintPal-APK) · [iOS](https://github.com/regdiliKUN/ModelPaintPal-iOS)） |
 | [3d-print-forge](https://github.com/regdiliKUN/3d-print-forge) | Inspect → repair → hollow → supports → export, as a 6-step wizard · 6 步向导处理打印模型 |
 | [md-to-quads-blender](https://github.com/regdiliKUN/md-to-quads-blender) | Marvelous Designer triangles → clean UV-mapped quads in Blender · MD 布料三角面转四边面 |
 | [AI3D-Print-Flow](https://github.com/regdiliKUN/AI3D-Print-Flow) | Image → watertight printable STL, fully local · 图片转可打印 STL |
@@ -34,7 +43,9 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 
 | Project | What it does · 做什么 |
 |---|---|
-| [local-ai-kit](https://github.com/regdiliKUN/local-ai-kit) | GUI installer + dashboard for running LLMs on your GPU · 本地大模型一键部署与控制台 |
+| [local-ai-kit](https://github.com/regdiliKUN/local-ai-kit) | GUI installer + dashboard for running LLMs on your GPU · 本地大模型一键部署与控制台（[卸载工具](https://github.com/regdiliKUN/local-ai-kit-uninstaller)） |
+| [shengtu-studio](https://github.com/regdiliKUN/shengtu-studio) | Local image generation: text, reference images, 3D models, sketches and markups as input; swappable model core · 本地生图，可换内核 |
+| [aesthetic-judge](https://github.com/regdiliKUN/aesthetic-judge) | Honest local critique of images that learns your taste · 不拍马屁的本地图片审美评审 |
 | [BiliSummary](https://github.com/regdiliKUN/BiliSummary) | Timestamped summaries of Bilibili videos · B 站视频带时间戳的结构化摘要 |
 | [VoxScribe-Offline-ASR](https://github.com/regdiliKUN/VoxScribe-Offline-ASR) | Offline speech-to-text, single EXE · 离线语音转文字，单文件免安装 |
 | [info-butler](https://github.com/regdiliKUN/info-butler) | Local-first notes that organize, link and summarize themselves · 自动分类、关联、总结的个人知识库 |
@@ -48,6 +59,8 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 - [lingshu](https://github.com/regdiliKUN/lingshu): performance-optimized derivative of [dsh-memory](https://github.com/FuRongJun-1999/dsh-memory), long-term memory for AI agents · AI Agent 长期记忆（衍生优化版）
 - [strata-dsh-workbench](https://github.com/regdiliKUN/strata-dsh-workbench): local AI workbench integrating Strata + dsh · 本地 AI 工作台集成
 - [codex-handoff](https://github.com/regdiliKUN/codex-handoff): carry Codex chats between two PCs · Codex 聊天跨电脑交接
+- [codex-switcher](https://github.com/regdiliKUN/codex-switcher): switch Codex CLI between the official account, API keys and DeepSeek · Codex 配置一键切换
+- [codex-session-counter](https://github.com/regdiliKUN/codex-session-counter): session counter bar and tray popup for Codex (preview) · Codex 会话计数浮窗（预览版）
 - [creative-tools-atlas](https://github.com/regdiliKUN/creative-tools-atlas): atlas of creative tools on GitHub · GitHub 创作工具星图
 - [ruic-studio](https://github.com/regdiliKUN/ruic-studio): browser-based Live2D-style avatar studio · 浏览器端虚拟形象工作室
 - [web-image-grabber](https://github.com/regdiliKUN/web-image-grabber) · [desktop-icon-manager](https://github.com/regdiliKUN/desktop-icon-manager): small Windows utilities · Windows 小工具
