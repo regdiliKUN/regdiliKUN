@@ -41,6 +41,7 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 | [zbrush-rizomuv-eye-uv-bridge](https://github.com/regdiliKUN/zbrush-rizomuv-eye-uv-bridge) | Eye decal OBJ from ZBrush → RizomUV auto-unwrap into 0–1 with a stretch check · 眼贴 UV 自动展开到 RizomUV |
 | [ModelPaintPal](https://github.com/regdiliKUN/ModelPaintPal) | Find, mix and match hobby paints · 模型漆找色、调色助手（[Android](https://github.com/regdiliKUN/ModelPaintPal-APK) · [iOS](https://github.com/regdiliKUN/ModelPaintPal-iOS)） |
 | [3d-print-forge](https://github.com/regdiliKUN/3d-print-forge) | Inspect → repair → hollow → supports → export, as a 6-step wizard · 6 步向导处理打印模型 |
+| [resin-params](https://github.com/regdiliKUN/resin-params) | Resin printing parameter notebook: look up settings by printer + resin, log prints, see past successes and failures · 树脂参数库：按机器+树脂查参数、记录打印结果 |
 | [md-to-quads-blender](https://github.com/regdiliKUN/md-to-quads-blender) | Marvelous Designer triangles → clean UV-mapped quads in Blender · MD 布料三角面转四边面 |
 | [AI3D-Print-Flow](https://github.com/regdiliKUN/AI3D-Print-Flow) | Image → watertight printable STL, fully local · 图片转可打印 STL |
 | [desensitized-figurine-ai](https://github.com/regdiliKUN/desensitized-figurine-ai) | Local anime figurine pipeline: image → 3D → print prep · 本地二次元手办 AI 工作流 |
