@@ -11,6 +11,7 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 | Project | What it does · 做什么 |
 |---|---|
 | [ZBrush-GrooveFix](https://github.com/regdiliKUN/ZBrush-GrooveFix) | Re-cut narrow grooves that DynaMesh filled, fused or bridged; only the masked area changes · DynaMesh 后粘连、填浅的窄沟一键刻开 |
+| [ZBrush-LeatherStitch](https://github.com/regdiliKUN/ZBrush-LeatherStitch) | Leather stitch & crease brushes: groove, slanted stitches and needle holes in one stroke, following curves · 皮革缝线笔刷：一笔刷出压槽、斜针和针眼，转弯跟着走 |
 | [ZHairGen](https://github.com/regdiliKUN/ZHairGen) | Grow editable, printable hair strands from a mask · 从遮罩长出可编辑、可打印的发束 |
 | [HairFlow](https://github.com/regdiliKUN/HairFlow) | Seam-free long hair grooves with one Curve-mode stroke · 长发沟壑一笔贯通 |
 | [ZBrush-StageKeep](https://github.com/regdiliKUN/ZBrush-StageKeep) | Keep Stager Home/Target stages through Mirror And Weld, DynaMesh, ZRemesher · 镜像焊接后起始/终止阶段不丢失 |
