@@ -43,6 +43,7 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 | [3d-print-forge](https://github.com/regdiliKUN/3d-print-forge) | Inspect → repair → hollow → supports → export, as a 6-step wizard · 6 步向导处理打印模型 |
 | [resin-params](https://github.com/regdiliKUN/resin-params) | Resin printing parameter notebook: look up settings by printer + resin, log prints, see past successes and failures · 树脂参数库：按机器+树脂查参数、记录打印结果 |
 | [md-to-quads-blender](https://github.com/regdiliKUN/md-to-quads-blender) | Marvelous Designer triangles → clean UV-mapped quads in Blender · MD 布料三角面转四边面 |
+| [glb2obj](https://github.com/regdiliKUN/glb2obj) | Batch-convert AI-generated GLB / glTF to OBJ for ZBrush: welded seams, Polypaint, polygroups · AI 生成的 GLB 批量转 OBJ，进 ZBrush 不裂缝、直接带颜色和多边形组 |
 | [AI3D-Print-Flow](https://github.com/regdiliKUN/AI3D-Print-Flow) | Image → watertight printable STL, fully local · 图片转可打印 STL |
 | [desensitized-figurine-ai](https://github.com/regdiliKUN/desensitized-figurine-ai) | Local anime figurine pipeline: image → 3D → print prep · 本地二次元手办 AI 工作流 |
 | [Creative3D](https://github.com/regdiliKUN/Creative3D) | One sentence or image → parametric 3D shapes → STL · 一句话 / 一张图生成参数化模型 |
