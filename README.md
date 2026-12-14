@@ -32,19 +32,22 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 | [zbrush-learning-guide](https://github.com/regdiliKUN/zbrush-learning-guide) | Hover any button and press a hotkey for a detailed Chinese explanation · 悬停按钮按快捷键，弹出中文功能说明 |
 | [blender-learning-guide](https://github.com/regdiliKUN/blender-learning-guide) | Blender add-on: 72 Chinese tutorials, search by category, right-click help on native controls · Blender 中文学习指南：72 项教程、分类搜索、原生控件右键说明 |
 | [maya-learning-guide](https://github.com/regdiliKUN/maya-learning-guide) | Maya plugin: hover help for features, search and a personal knowledge base (Maya 2023/2025) · Maya 中文学习指南：悬浮功能说明、搜索与个人知识库 |
+| [marvelous-designer-learning-guide](https://github.com/regdiliKUN/marvelous-designer-learning-guide) | Marvelous Designer guide: hover any button, menu or parameter for a Chinese explanation (MD 2025) · Marvelous Designer 学习指南：悬停按钮、菜单、参数即显示中文说明 |
 
 #### 🖨️ 3D printing & figurines · 3D 打印与手办
 
 | Project | What it does · 做什么 |
 |---|---|
 | [PegCheck](https://github.com/regdiliKUN/PegCheck) | Check split print parts before assembly: peg clearance, interference, undercuts, wall thickness · 手办分件桩位公差、干涉、倒扣、壁厚检测 |
+| [figure-assembly-manual](https://github.com/regdiliKUN/figure-assembly-manual) | Turn split figure STL parts into a printable assembly manual (pptx/PDF): parts list, exploded step diagrams, per-step parts tray · 手办分件 STL 一键生成组装说明书 |
 | [eye-decal-designer](https://github.com/regdiliKUN/eye-decal-designer) | Draw figurine eye waterslide decals with an Illustrator-style pen, export at real size · 钢笔描参考图画手办眼睛水贴 |
-| [zbrush-rizomuv-eye-uv-bridge](https://github.com/regdiliKUN/zbrush-rizomuv-eye-uv-bridge) | Eye decal OBJ from ZBrush → RizomUV auto-unwrap into 0–1 with a stretch check · 眼贴 UV 自动展开到 RizomUV |
+| [zbrush-figure-decal-auto-uv](https://github.com/regdiliKUN/zbrush-figure-decal-auto-uv) | Eye decal OBJ from ZBrush → RizomUV auto-unwrap into 0–1 with a stretch check · 眼贴 UV 自动展开到 RizomUV |
 | [ModelPaintPal](https://github.com/regdiliKUN/ModelPaintPal) | Find, mix and match hobby paints · 模型漆找色、调色助手（[Android](https://github.com/regdiliKUN/ModelPaintPal-APK) · [iOS](https://github.com/regdiliKUN/ModelPaintPal-iOS)） |
 | [3d-print-forge](https://github.com/regdiliKUN/3d-print-forge) | Inspect → repair → hollow → supports → export, as a 6-step wizard · 6 步向导处理打印模型 |
 | [resin-params](https://github.com/regdiliKUN/resin-params) | Resin printing parameter notebook: look up settings by printer + resin, log prints, see past successes and failures · 树脂参数库：按机器+树脂查参数、记录打印结果 |
 | [md-to-quads-blender](https://github.com/regdiliKUN/md-to-quads-blender) | Marvelous Designer triangles → clean UV-mapped quads in Blender · MD 布料三角面转四边面 |
 | [glb2obj](https://github.com/regdiliKUN/glb2obj) | Batch-convert AI-generated GLB / glTF to OBJ for ZBrush: welded seams, Polypaint, polygroups · AI 生成的 GLB 批量转 OBJ，进 ZBrush 不裂缝、直接带颜色和多边形组 |
+| [figure-head-generator](https://github.com/regdiliKUN/figure-head-generator) | Parametric anime figure head generator: presets + 30+ sliders deform a hand-sculpted template head, export printable STL/OBJ · 手办头雕生成器：预设 + 30 多个滑杆调整模板头雕，导出可打印 STL/OBJ |
 | [AI3D-Print-Flow](https://github.com/regdiliKUN/AI3D-Print-Flow) | Image → watertight printable STL, fully local · 图片转可打印 STL |
 | [desensitized-figurine-ai](https://github.com/regdiliKUN/desensitized-figurine-ai) | Local anime figurine pipeline: image → 3D → print prep · 本地二次元手办 AI 工作流 |
 | [Creative3D](https://github.com/regdiliKUN/Creative3D) | One sentence or image → parametric 3D shapes → STL · 一句话 / 一张图生成参数化模型 |
