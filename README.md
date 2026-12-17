@@ -72,6 +72,7 @@ I make figurines in ZBrush and 3D-print them, and I build the tools I wish I had
 
 - [lingshu](https://github.com/regdiliKUN/lingshu): performance-optimized derivative of [dsh-memory](https://github.com/FuRongJun-1999/dsh-memory), long-term memory for AI agents · AI Agent 长期记忆（衍生优化版）
 - [strata-dsh-workbench](https://github.com/regdiliKUN/strata-dsh-workbench): local AI workbench integrating Strata + dsh · 本地 AI 工作台集成
+- [codex-quota-viewer](https://github.com/regdiliKUN/codex-quota-viewer): see the 5-hour / weekly Codex limits of many ChatGPT accounts at once, switch Codex to any of them in one click · 多账号 Codex 额度一览、一键切换 Codex 账号
 - [codex-handoff](https://github.com/regdiliKUN/codex-handoff): carry Codex chats between two PCs · Codex 聊天跨电脑交接
 - [codex-switcher](https://github.com/regdiliKUN/codex-switcher): switch Codex CLI between the official account, API keys and DeepSeek · Codex 配置一键切换
 - [codex-session-counter](https://github.com/regdiliKUN/codex-session-counter): session counter bar and tray popup for Codex (preview) · Codex 会话计数浮窗（预览版）
